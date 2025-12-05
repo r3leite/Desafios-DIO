@@ -1,0 +1,33 @@
+# Relatório de Implementação de Serviços AWS
+
+Data: 05/12/2025
+Empresa: Abstergo Industries 
+Responsável: Renan Souza
+
+## Introdução
+Este relatório apresenta o processo de implementação de ferramentas na empresa Abstergo Industries, realizado por Renan Souza. O objetivo do projeto foi elencar 3 serviços AWS, com a finalidade de realizar diminuição de custos imediatos.
+
+## Descrição do Projeto
+O projeto de implementação de ferramentas foi dividido em 3 etapas, cada uma com seus objetivos específicos. A seguir, serão descritas as etapas do projeto:
+
+Etapa 1: 
+•	Nome da ferramenta: AWS Cost Explorer
+•	Foco da ferramenta: Análise e identificação de custos
+•	Descrição de caso de uso: Utilizado para mapear gastos atuais, identificar recursos ociosos e apontar oportunidades imediatas de redução de custos por meio de relatórios detalhados e recomendações.
+Etapa 2: 
+•	Nome da ferramenta: Amazon EC2 Auto Scaling + Spot Instances
+•	Foco da ferramenta: Otimização de computação e redução de custo operacional
+•	Descrição de caso de uso: Implementado para ajustar automaticamente a capacidade das instâncias conforme a demanda e substituir cargas tolerantes a interrupções por instâncias Spot, diminuindo custos sem impacto no desempenho.
+
+
+Etapa 3: 
+•	Nome da ferramenta: S3 Intelligent-Tiering
+•	Foco da ferramenta: Otimização de armazenamento
+•	Descrição de caso de uso: Configurado para mover automaticamente dados pouco acessados para camadas mais baratas, reduzindo custos de armazenamento sem necessidade de gerenciamento manual.
+
+## Conclusão
+A implementação de ferramentas na empresa Abstergo Industries tem como esperado benefícios das otimizações das ferramentas utilizadas, o que aumentarão a eficiência e a produtividade da empresa. Recomenda-se a continuidade da utilização das ferramentas implementadas e a busca por novas tecnologias que possam melhorar ainda mais os processos da empresa.
+
+## Anexos
+Assinatura do Responsável pelo Projeto: Renan Souza
+Renan Souza
